@@ -3,24 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stysheet" href="styles.css">    
+    <link rel="stysheet" href="/styles.css">    
     <title>DevGenn</title>
+
+    <style>
+  
+div {
+    border: 1px solid #29a9d0;
+    
+}
+
+.carnet{
+
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+ }
+ 
+
+.carnet-informacion {
+    color: #130f76;
+    background-color: hsl(238, 100%, 90%);
+    width: 400px;
+    height: 300px;
+}
+ .gmail  {
+    width: 50px;
+    height:50px;
+ }
+.git{
+      width: 50px;
+      height:50px; 
+      display: flex;
+
+}  
+.ubicacion{
+      width: 30px;
+      height:30px;
+}
+
+
+.carnet-nombre {
+    
+     background-color: hsl(238, 100%, 90%);
+    width: 300px;
+    height: 300px;
+}
+.fotoCarnet{
+    width: 200px;
+    height: 200px;
+    border: #130f76;
+    border: 40x;
+    
+}
+h1 {
+    text-align: right;
+    text-align: center;
+}
+h2 {
+    text-align: left ;
+    text-align: center;
+}
+    </style>
+
 </head>
 <body>
-  <h1>Alejandra</h1>
-     <figure>
-         <img src="https://img.magnific.com/vector-premium/dibujo-chica-cabello-rosa-fondo-amarillo_1230457-10762.jpg?semt=ais_hybrid&w=740&q=80"
-             alt="imagen de Alejandra">  
-      </figure>
-
-          <section class="informacion personal">
-                        <p class="Ciudad">Ciudad:Bogotá</p>
-                        <p class="hobby">Leer</p>
-                        <a href="gmail:Alejabonita034@hola.com">Alejabonita034@hola.com</a>
-                     
-
-
+    
+<div class="carnet"> 
+    <div class="carnet-informacion">
+        <section class="informacion personal">
+            <h1 class="rol">Desarrolladora</h1>
+             <p><img class="ubicacion" src="https://png.pngtree.com/png-vector/20190508/ourmid/pngtree-vector-location-icon-png-image_1028361.jpg" alt="Logo ubicacion">Ciudad:Bogotá</p>
+                <p>Hobby:Leer</p>
+                 <p>Tecnologia favorita:Java</p>
+                     <img class="gmail" src="https://cdn-icons-png.flaticon.com/512/732/732026.png" alt="Logo gmail">
+                    <a href="mailto:Valebonita034@hola.com">Valebonita034@hola.com</a>
+                    <br>
+                <a href="https://github.com/valediazbel-cell"> <img class="git" src="https://cdn.pixabay.com/photo/2022/01/30/13/33/github-6980894_960_720.png" alt="Logo Github"></a>
                       
-            </section>
+        </section>
+    </div>
+    <div class="carnet-nombre"> 
+       <figure>
+         <img class="fotoCarnet" src="https://img.magnific.com/vector-premium/dibujo-mujer-cabello-largo-camisa-que-dice-palabra-el_1187092-21675.jpg?w=360"
+             alt="imagen de Valeria"> 
+        </figure>
+        <h2>Valeria</h2>
+    </div>
+</div>
+
+
+          
 
 </html>

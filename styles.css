@@ -1,0 +1,29 @@
+div {
+    border: 1px solid #aaa;
+    
+}
+
+.carnet{
+
+    display: flex;
+ .gmail  {
+    width: 50px;
+    height:50px
+ }
+.git{
+      width: 50px;
+      height:50px 
+}  
+.ubicacion{
+      width: 30px;
+      height:30px 
+}
+
+}
+
+.fotoCarnet{
+    width: 200px;
+    height: 200px;
+    border: #130f76;
+    
+}
